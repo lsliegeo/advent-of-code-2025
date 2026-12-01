@@ -5,36 +5,36 @@ edition = "2024"
 
 [[bin]]
 name="day_01"
-path= "src/day_01.rs"
+path= "rust/day_01.rs"
 
 [[bin]]
 name="day_02"
-path= "src/day_02.rs"
+path= "rust/day_02.rs"
 
 [[bin]]
 name="day_03"
-path= "src/day_03.rs"
+path= "rust/day_03.rs"
 
 [[bin]]
 name="day_04"
-path= "src/day_04.rs"
+path= "rust/day_04.rs"
 
 [[bin]]
 name="day_05"
-path= "src/day_05.rs"
+path= "rust/day_05.rs"
 
 [[bin]]
 name="day_06"
-path= "src/day_06.rs"
+path= "rust/day_06.rs"
 
 [[bin]]
 name="day_07"
-path= "src/day_07.rs"
+path= "rust/day_07.rs"
 
 [[bin]]
 name="day_08"
-path= "src/day_08.rs"
+path= "rust/day_08.rs"
 
 [[bin]]
 name="day_09"
-path= "src/day_09.rs"
+path= "rust/day_09.rs"

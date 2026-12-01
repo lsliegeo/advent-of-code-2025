@@ -1,4 +1,5 @@
 target/
 .idea/
-input/
+inputs/
+__pycache__/
 adventofcode.com_cookies.txt
